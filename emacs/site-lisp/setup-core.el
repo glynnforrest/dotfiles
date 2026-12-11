@@ -335,22 +335,47 @@ or if using plists
    :keymaps 'grep-mode-map
    "M-e" 'wgrep-change-to-wgrep-mode))
 
-(use-package company
-  :diminish ""
+(use-package corfu
+  :init
+  (setq corfu-auto t
+        corfu-auto-delay 0
+        corfu-auto-prefix 2
+        corfu-count 10
+        corfu-quit-at-boundary 'separator
+        corfu-quit-no-match 'separator)
   :config
-  (global-company-mode)
-  (setq company-idle-delay 0
-        company-minimum-prefix-length 2
-        company-dabbrev-downcase nil
-        company-dabbrev-ignore-case nil
-        company-tooltip-limit 10)
+  (global-corfu-mode)
 
   (general-define-key
-   :keymaps '(company-active-map company-search-map company-filter-map)
-   "C-j" #'company-select-next
-   "C-k" #'company-select-previous
-   "C-h" #'company-show-doc-buffer
+   :keymaps 'corfu-map
+   "C-j" #'corfu-next
+   "C-k" #'corfu-previous
+   "C-h" #'corfu-info-documentation
    "TAB" nil))
+
+;; Word and file completion when no language server is managing the
+;; buffer. Eglot's capf runs first; these only run if it returns nil.
+(use-package cape
+  :config
+  (setq dabbrev-case-fold-search nil
+        dabbrev-case-replace nil)
+  (add-hook 'completion-at-point-functions #'cape-dabbrev)
+  (add-hook 'completion-at-point-functions #'cape-file))
+
+;; Corfu's child-frame popup doesn't work in a terminal. corfu-terminal
+;; draws it with overlays instead. Only enable it for non-graphical
+;; frames, so GUI frames keep child frames. In a daemon, enable it when
+;; a terminal client frame is created.
+(use-package corfu-terminal
+  :config
+  (defun gf/corfu-terminal-enable (&optional _frame)
+    "Enable `corfu-terminal-mode' when the selected frame is a terminal."
+    (unless (display-graphic-p)
+      (corfu-terminal-mode +1)))
+
+  (if (daemonp)
+      (add-hook 'server-after-make-frame-hook #'gf/corfu-terminal-enable)
+    (gf/corfu-terminal-enable)))
 
 (use-package eglot
   :ensure nil
