@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (defvar gf/tmux--target-panes nil "p-list of tmux sessions and their target panes.")
 (defvar gf/tmux--previous-cmds nil "p-list of tmux sessions and their previous commands.")
 

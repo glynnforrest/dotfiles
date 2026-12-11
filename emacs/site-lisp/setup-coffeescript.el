@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package coffee-mode
    ;; :mode "\\.coffee\\'"
    :config

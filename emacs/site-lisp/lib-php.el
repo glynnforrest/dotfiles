@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; (defun test-this-or-related-php-file ()
 ;;   "Run test-case-run on the current buffer, or the related test case
 ;; file if open."

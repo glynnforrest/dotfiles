@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 'general)
 
 (general-define-key

@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; Cursor configuration.
 (setq evil-insert-state-cursor '("#38a2ea" bar))
 (setq evil-normal-state-cursor '("#38a2ea" box))

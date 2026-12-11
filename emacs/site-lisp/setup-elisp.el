@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package cask-mode)
 
 (use-package lisp-mode

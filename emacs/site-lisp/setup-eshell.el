@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; eshell
 (require 'eshell)
 

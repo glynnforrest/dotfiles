@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (setq package-enable-at-startup nil)
 
 ;; https://github.com/progfolio/elpaca/blob/master/doc/init.el

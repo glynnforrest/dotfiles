@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package edit-server
   :config
   (unless (process-status "edit-server")

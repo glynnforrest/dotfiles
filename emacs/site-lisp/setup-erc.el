@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; ERC
 (require 'erc)
 (require 'erc-spelling)

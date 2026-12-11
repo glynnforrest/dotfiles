@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 ;; pp-macroexpand-last-sexp does the same, but isn't read-only and writes a noisy message
 (defun gf/show-previous-sexp-macro-expand ()
   "Show the result of macro expanding the previous sexp."

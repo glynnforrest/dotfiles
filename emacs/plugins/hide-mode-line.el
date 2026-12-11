@@ -1,4 +1,4 @@
-;;; hide-mode-line.el --- Hides the mode line when there is only one frame and
+;;; hide-mode-line.el --- Hides the mode line when there is only one frame and -*- lexical-binding: t; -*-
 ;;; one buffer.
 ;;
 ;; Filename: hide-mode-line.el

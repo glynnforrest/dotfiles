@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (defun gf/comma-to-end-of-sentence ()
   "Change the next comma to a full stop and capitalise the next word."
   (interactive)

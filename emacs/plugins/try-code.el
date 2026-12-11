@@ -1,4 +1,4 @@
-;;; try-code.el --- try out a new idea by commenting out old code
+;;; try-code.el --- try out a new idea by commenting out old code -*- lexical-binding: t; -*-
 
 ;; Filename: try-code.el
 ;; Description:

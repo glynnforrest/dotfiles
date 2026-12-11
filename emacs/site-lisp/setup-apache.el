@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package apache-mode
   :mode "virtual-host\\.conf\\'")
 

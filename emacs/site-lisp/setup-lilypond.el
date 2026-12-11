@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package lilypond-mode
   :mode ("\\.ly$" . LilyPond-mode))
 

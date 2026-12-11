@@ -1,4 +1,4 @@
-;;; rotate-text.el --- cycle through words, symbols and patterns
+;;; rotate-text.el --- cycle through words, symbols and patterns -*- lexical-binding: t; -*-
 ;;
 ;; Copyright (C) 2009 Nikolaj Schumacher
 ;;

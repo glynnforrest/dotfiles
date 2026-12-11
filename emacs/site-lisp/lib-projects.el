@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (require 's)
 
 (defvar gf/projects-file-override-alist '()

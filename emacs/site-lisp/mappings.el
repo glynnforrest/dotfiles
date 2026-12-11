@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (define-key global-map (kbd "C-x e") 'gf/eval-and-replace-sexp)
 (define-key global-map (kbd "C-x C-e") 'eval-last-sexp)
 (define-key global-map (kbd "C-x E") 'gf/eval-print-last-sexp)

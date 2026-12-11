@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package sqlup-mode
   :defer t
   :init

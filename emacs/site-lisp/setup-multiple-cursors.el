@@ -1,3 +1,5 @@
+;; -*- lexical-binding: t; -*-
+
 (use-package multiple-cursors
   :config
   ;; Thanks to tkf on
